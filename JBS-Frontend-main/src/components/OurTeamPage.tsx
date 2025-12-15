@@ -18,7 +18,7 @@ const teamMembers = [
     name: "Sara Hasan",
     role: "Head of Consulting, KSA and Pakistan",
     email: "sara.hasan@jbs.live",
-    imagePath: "/assets/AboutUs/Team/Sara-Hasan.jpg",
+    imagePath: "/assets/Sara-Hasan.jpg",
     linkedin: "https://www.linkedin.com/in/sarahasandigital/",
   },
   {
